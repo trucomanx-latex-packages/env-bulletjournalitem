@@ -1,6 +1,6 @@
 # env-bulletjournalitem package
 
-Creates a colorized equation box environment
+Creates a colorized itemize box environment
 
 ![Screenshot](screenshot.png)
 
