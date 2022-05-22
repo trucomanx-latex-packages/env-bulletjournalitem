@@ -1,0 +1,142 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+
+\usepackage{env-bulletjournalitem}
+\usepackage{lipsum}
+\usepackage[margin=25mm]{geometry}
+
+%opening
+\title{env-bulletjournalitem package}
+\author{Fernando Pujaico Rivera}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Creates a colorized tcolorbox enumerate box environment
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Install package}\label{sec:install}
+Put the env-bulletjournalitem.sty file in any of these locations
+\begin{itemize}
+\item Put the \texttt{env-bulletjournalitem.sty} file in the same path of main tex file.
+\item Execute the commmand:
+\begin{verbatim}
+kpsewhich -var-value=TEXMFHOME
+\end{verbatim}
+and this returns the path of local tex files. By example, if returns 
+\begin{verbatim}
+/home/username/texmf
+\end{verbatim}
+then, put the \texttt{env-bulletjournalitem.sty} file in the directory.
+\begin{verbatim}
+/home/username/texmf/tex/latex/env-bulletjournalitem/env-bulletjournalitem.sty
+\end{verbatim}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Load the package}
+To load the package use the next command in the preamble of main tex document.
+
+\begin{verbatim}
+\usepackage{env-bulletjournalitem}
+\end{verbatim}
+
+The command \texttt{usepackage} find the \texttt{env-bulletjournalitem.sty} file 
+in the directories listed in the Section \ref{sec:install}.
+By other side, if we locate the \texttt{env-bulletjournalitem.sty} file in
+\texttt{/some/path}, the we can load the package using the next command.
+
+\begin{verbatim}
+\usepackage{/some/path/env-bulletjournalitem}
+\end{verbatim}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Using the package}
+They are shown some examples use of all macros in the package.\\
+
+\begin{verbatim}
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-1]
+\tcbitem \lipsum[1][2-2]
+\tcbitem \lipsum[1][3-3]
+\end{bulletjournalitem}
+\end{verbatim}
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-1]
+\tcbitem \lipsum[1][2-2]
+\tcbitem \lipsum[1][3-3]
+\end{bulletjournalitem}
+
+
+\section{Customizing the enviroment}
+
+The code shows the use of \texttt{bulletjournalitem} enviroment with 
+customizing parameters.
+
+
+\begin{verbatim}
+\SetEnvBulletJournalItemFrameTickness{1pt}
+\SetEnvBulletJournalItemFrameColor{gray!10}
+\SetEnvBulletJournalItemBackColor{yellow!5}
+\SetEnvBulletJournalItemPadding{0pt}
+\SetEnvBulletJournalItemIndent{24pt}
+\SetEnvBulletJournalItemItemPicture{\pgfornament[width=\linewidth,color=blue]{1}}
+\SetEnvBulletJournalItemItemWidth{14pt}
+\SetEnvBulletJournalItemItemHeight{14pt}
+
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-3]
+\tcbitem \lipsum[1][2-4]
+\tcbitem \lipsum[1][3-5]
+\end{bulletjournalitem}
+\end{verbatim}
+\SetEnvBulletJournalItemFrameTickness{1pt}
+\SetEnvBulletJournalItemFrameColor{gray!10}
+\SetEnvBulletJournalItemBackColor{yellow!5}
+\SetEnvBulletJournalItemPadding{0pt}
+\SetEnvBulletJournalItemIndent{24pt}
+\SetEnvBulletJournalItemItemPicture{\pgfornament[width=\linewidth,color=blue]{1}}
+\SetEnvBulletJournalItemItemWidth{14pt}
+\SetEnvBulletJournalItemItemHeight{14pt}
+
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-3]
+\tcbitem \lipsum[1][2-4]
+\tcbitem \lipsum[1][3-5]
+\end{bulletjournalitem}
+
+\begin{verbatim}
+\SetEnvBulletJournalItemFrameTickness{1pt}
+\SetEnvBulletJournalItemFrameColor{gray!10}
+\SetEnvBulletJournalItemBackColor{yellow!5}
+\SetEnvBulletJournalItemPadding{0pt}
+\SetEnvBulletJournalItemIndent{24pt}
+\SetEnvBulletJournalItemItemPicture{\includegraphics[width=\linewidth]{star.png}}
+\SetEnvBulletJournalItemItemWidth{19pt}
+\SetEnvBulletJournalItemItemHeight{14pt}
+
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-3]
+\tcbitem \lipsum[1][2-4]
+\tcbitem \lipsum[1][3-5]
+\end{bulletjournalitem}
+\end{verbatim}
+\SetEnvBulletJournalItemFrameTickness{1pt}
+\SetEnvBulletJournalItemFrameColor{gray!10}
+\SetEnvBulletJournalItemBackColor{yellow!5}
+\SetEnvBulletJournalItemPadding{0pt}
+\SetEnvBulletJournalItemIndent{24pt}
+\SetEnvBulletJournalItemItemPicture{\includegraphics[width=\linewidth]{star.png}}
+\SetEnvBulletJournalItemItemWidth{19pt}
+\SetEnvBulletJournalItemItemHeight{14pt}
+
+\begin{bulletjournalitem}
+\tcbitem \lipsum[1][1-3]
+\tcbitem \lipsum[1][2-4]
+\tcbitem \lipsum[1][3-5]
+\end{bulletjournalitem}
+
+\end{document}
