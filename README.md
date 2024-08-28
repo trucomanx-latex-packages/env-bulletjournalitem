@@ -7,7 +7,7 @@ Creates a colorized itemize box environment
 ## Install package
 Put the env-bulletjournalitem.sty file in any of these locations
 
-* Put the `env-bulletjournalitem.sty` file in the same path of main tex file.
+* Put the `env-bulletjournalitem.sty` file in the same path of main tex file, or.
 * Execute the commmand:
 
 		kpsewhich -var-value=TEXMFHOME
